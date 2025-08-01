@@ -1,0 +1,19 @@
+{
+  "theme": "GitHub",
+  "selectedAuthType": "oauth-personal",
+  //use other based on how you autheticated gemini
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--user-data-dir",
+        "gemini-playwright",
+        "--save-trace",
+        "--output-dir",
+        "test-artifacts"
+      ]
+    }
+  },
+  "autoAccept": true //This one is for allowing gemini to accept all actions if nor required make it false
+}

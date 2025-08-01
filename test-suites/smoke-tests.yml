@@ -1,0 +1,9 @@
+name: "Smoke Test Suite"
+description: "Quick smoke tests for critical functionality"
+tags:
+  - smoke
+  - critical
+  - fast
+environment: "dev"
+test-cases:
+  - "test-cases/user-login.yml"
